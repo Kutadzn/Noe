@@ -1,0 +1,10 @@
+{
+  "name": "ascension-club",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node scripts/preview.mjs",
+    "share": "node scripts/preview.mjs --share"
+  }
+}
